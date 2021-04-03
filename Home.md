@@ -9,3 +9,4 @@ Pages/Documentation:
 * [Setting up development enviorment](https://github.com/CoomTeam/Students-Quiz/wiki/Development)
 * [Roles of the team in Agile](https://github.com/CoomTeam/Students-Quiz/wiki/Team-structure)
 * [Project requirements as User Stories](https://github.com/CoomTeam/Students-Quiz/wiki/Requirements-User-stories--Validation)
+* [Communication and Daily meeting plan](https://github.com/CoomTeam/Students-Quiz/wiki/Communication-and-meeting-plan)
