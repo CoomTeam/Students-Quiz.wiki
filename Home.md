@@ -9,10 +9,9 @@ The Idea is to recreate the **16 Personality quiz** and create **HZ Student type
 
 This quiz will help **HZ Marketing team** to collect Emails of the prospective students into the CRM system, which will be later used by **HZ Marketing team** in their marketing purposes.
 
+## Link and Documentation
 
-Links below will take you to different pages/documentations of our project.
-
-### Pages/Documentation:
+###Links below will take you to different pages/documentations of our project:
 * [Setting up development enviorment](https://github.com/CoomTeam/Students-Quiz/wiki/Development)
 * [Roles of the team in Agile](https://github.com/CoomTeam/Students-Quiz/wiki/Team-structure)
 * [Project requirements as User Stories](https://github.com/CoomTeam/Students-Quiz/wiki/Requirements-User-stories--Validation)
