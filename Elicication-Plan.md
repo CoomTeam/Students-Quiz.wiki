@@ -1,34 +1,34 @@
-•	HZ Marketing team – Hugo Massar (stakeholders, client)
+ 	HZ Marketing team – Hugo Massar (stakeholders, client)
 
-o	Interview (Daniil, Kirill), Mind map (Daniil), Prototype (No Prototype)
--	Satisfiers, Delighters, Dissatisfiers
+	Interview (Daniil, Kirill), Mind map (Daniil), Prototype (No Prototype)
+	Satisfiers, Delighters, Dissatisfiers
 
-•	Prospective student - 10 (stakeholder, user) MBY interview
+	Prospective student - 10 (stakeholder, user) MBY interview
 
-o	Questionnaire (-), Prototype (No Prototype)
--	Satisfiers, Dissatisfiers
+	Questionnaire (-), Prototype (No Prototype)
+	Satisfiers, Dissatisfiers
 
-•	HZ website / HZ unified file (Current platform, documentation)
+	HZ website / HZ unified file (Current platform, documentation)
 
-o	Documentation (Kirils)
--	Basic needs
+	Documentation (Kirils)
+	Basic needs
 
-•	Third party BuzzFeed Quiz /16 Personality quiz (system in operation)
+	Third party BuzzFeed Quiz /16 Personality quiz (system in operation)
 
-o	Archaeology (Iosif)
--	Basic needs, Delighters
+	Archaeology (Iosif)
+	Basic needs, Delighters
 
-•	Laws on collecting emails /etc. on websites (Documentation)
+	Laws on collecting emails /etc. on websites (Documentation)
 
-o	Documentation (Deyan)
--	Basic needs
+	Documentation (Deyan)
+	Basic needs
 
-•	Google Analytics (Documentation, System in operation)
+	Google Analytics (Documentation, System in operation)
 
-o	Documentation (Boris) 
--	Basic needs
+	Documentation (Boris) 
+	Basic needs
 
-•	Cookie’s usage (Documentation)
+	Cookie’s usage (Documentation)
 
-o	Documentation (Helvis) 
--	Basic needs
+	Documentation (Helvis) 
+	Basic needs
