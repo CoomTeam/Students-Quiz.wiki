@@ -61,7 +61,7 @@ When button to submit adding of the new image did not work.
 Then Log and show the user what’s wrong with the adding or show Error screen.
 ```
 6.	As an admin, I want for me to be able to add new questions to the quiz, so that quiz would be filled with more relevant and newer questions. (Daniils)
-
+```
 Given Admin is on the admin panel and a new question for the quiz is needed.
 When Admin clicks add new question button 
 Then Add question page shows up. 
