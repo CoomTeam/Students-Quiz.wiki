@@ -6,20 +6,20 @@ Current roles of our team members
 * Team coach 
 * Developer
 
-###Daniils
+### Daniils
 * On-Site Customer
 * Developer
 
-###Helvis
+### Helvis
 * On-Site Customer
 * Developer
 
 ###Kirills
 * Tracker
-*Developer
+* Developer
 
-###Boris 
-*Developer
+### Boris 
+* Developer
 
-###Iosif
-*Developer
+### Iosif
+* Developer
