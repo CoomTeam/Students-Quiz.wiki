@@ -1,1 +1,1 @@
-HZ marketing process
+![](https://imgur.com/XvHRaCi)
