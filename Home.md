@@ -6,4 +6,4 @@ for the **HZ Marketing team**.
 Links below will take you to different pages/documentations of our project.
 
 Pages/Documentation:
-* [Setting up development enviorment](https://github.com/TheIceTube/IceTube/wiki/Images-of-the-final-game)
+* [Setting up development enviorment](https://github.com/CoomTeam/Students-Quiz/wiki/Development)
