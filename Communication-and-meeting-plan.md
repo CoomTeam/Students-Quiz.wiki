@@ -19,7 +19,8 @@ The current sprint On-Site customers are responsible for the communication with 
 After agreeing with the time slot On-Site customer plans Meeting in the MS Teams, and send it to the appropriate people.
 
 ```
-Planning of the meeting of the clients must be done at-least 1 week before the meeting, to insure there are no sudden changes.
+Planning of the meeting of the clients must be done at-least 1 week before the meeting, 
+to insure there are no sudden changes.
 ```
 
 ### Meeting plan for each day
