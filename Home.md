@@ -7,3 +7,4 @@ Links below will take you to different pages/documentations of our project.
 
 Pages/Documentation:
 * [Setting up development enviorment](https://github.com/CoomTeam/Students-Quiz/wiki/Development)
+*[Roles of the team in Agile](https://github.com/CoomTeam/Students-Quiz/wiki/Team-structure)
