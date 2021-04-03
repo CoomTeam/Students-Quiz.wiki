@@ -14,7 +14,7 @@ Current roles of our team members
 * On-Site Customer
 * Developer
 
-###Kirills
+### Kirills
 * Tracker
 * Developer
 
