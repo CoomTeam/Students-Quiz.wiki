@@ -3,7 +3,7 @@
 We are **Team 11** representing the **HZ University of Applied Sciences** and we a creating a **HZ Student type quiz**
 for the **HZ Marketing team**.
 
-**HZ Marketing team** has requested Team 11 to create a marketing quiz for the prospective students, that will help them to get to know university better in a very interactive and fun activity.
+**HZ Marketing team** has requested Team 11 to create a marketing quiz for the prospective students, that will help them to get to know university better in a very interactive and fun way.
 
 The Idea is to recreate the **16 Personality quiz** and create **HZ Student type quiz.** In which students find out, what kind of student they might be.
 
