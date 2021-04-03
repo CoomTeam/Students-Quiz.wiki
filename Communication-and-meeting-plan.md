@@ -18,6 +18,7 @@ Team coach must invite the person to the stand up before 16:00, day before the s
 This changes in accordance to the schedule on HZ Learn
 ```
 **Morning**
+
 Without lecture:
 * 9:00 - 9:20 - Daily stand up of the team members.
 * 11:00 - 12:00 - Working on the assignments and given project tasks.
