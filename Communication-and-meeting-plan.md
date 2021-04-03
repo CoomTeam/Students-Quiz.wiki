@@ -1,4 +1,4 @@
-###Communications between team members
+### Communications between team members
 
 Use application called Discord to communicate with the team members.
 
