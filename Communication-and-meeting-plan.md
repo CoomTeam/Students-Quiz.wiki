@@ -12,6 +12,15 @@ Assisted daily Stand-ups are done on MS Teams
 ```
 Team coach must invite the person to the stand up before 16:00, day before the set stand up date.
 ```
+### Communication with client
+
+The current sprint On-Site customers are responsible for the communication with the client. Use MS Teams/ Email to contact our client, to discuss and plan the meeting. Client must be informed beforehand on what will be discussed during the meeting.
+
+After agreeing with the time slot On-Site customer plans Meeting in the MS Teams, and send it to the appropriate people.
+
+```
+Planning of the meeting of the clients must be done at-least 1 week before the meeting, to insure there are no sudden changes.
+```
 
 ### Meeting plan for each day
 ```
