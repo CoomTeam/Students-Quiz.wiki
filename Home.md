@@ -7,7 +7,7 @@ for the **HZ Marketing team**.
 
 The Idea is to recreate the **16 Personality quiz** and create **HZ Student type quiz.** In which students find out, what kind of student type they might be.
 
-This quiz will help **HZ Marketing team** to collect Emails of the prospective students into the CRM system, which will be later used by **HZ Marketing team** in their marketing purposes.
+This quiz will help **HZ Marketing team** to collect Emails of the prospective students into the CRM system, which will be later used by **HZ Marketing team** in their marketing purposes and to later **recruit** prospective student in to the **HZ University of Applied Sciences**.
 
 ## Link and Documentation
 
