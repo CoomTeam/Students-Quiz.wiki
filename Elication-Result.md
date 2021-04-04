@@ -13,7 +13,7 @@ Mind map (Daniil), Prototype (No Prototype)
 **Third party BuzzFeed Quiz /16 Personality quiz (system in operation)**
 
 Archeology (Iosif)
-[Documentation of archaeology](https://drive.google.com/file/d/1umW2urDP17n6wMRYXzjBTdNUzrCYal9u/view?usp=sharing
+[Documentation of archaeology](https://drive.google.com/file/d/1umW2urDP17n6wMRYXzjBTdNUzrCYal9u/view?usp=sharing)
 
 
 **Laws on collecting emails /etc. on websites (Documentation)**
