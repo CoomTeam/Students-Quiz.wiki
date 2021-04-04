@@ -17,3 +17,5 @@ This quiz will help **HZ Marketing team** to collect Emails of the prospective s
 * [Project requirements as User Stories](https://github.com/CoomTeam/Students-Quiz/wiki/Requirements-User-stories--Validation)
 * [Communication and Daily meeting plan](https://github.com/CoomTeam/Students-Quiz/wiki/Communication-and-meeting-plan)
 * [Documentation and Diagramms](https://github.com/CoomTeam/Students-Quiz/wiki/Documentation-and-Diagramms)
+* [Current elicitation plan]()
+* [The elicitation results of the team]()
