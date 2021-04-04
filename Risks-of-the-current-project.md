@@ -9,5 +9,5 @@ Here you can see the risks, their description, impact, owner, contingency and wh
 out the whole project to mitigate them as much as possible.
 
 Risks: 
-![Risk](https://ibb.co/x5hrFwM)
+![Risk](https://i.postimg.cc/RVsRNVp0/Screenshot-2021-04-04-at-13-14-33.png)
 
