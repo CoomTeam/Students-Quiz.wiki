@@ -25,7 +25,7 @@ Documentation (Deyan)
 **Google Analytics (Documentation, System in operation)**
 
 Documentation (Boris)
-[Documentation on analytics](https://drive.google.com/file/d/14stgYtRQPZF9VIMXeLXX6VTk2vANB95F/view?usp=sharing
+[Documentation on analytics](https://drive.google.com/file/d/14stgYtRQPZF9VIMXeLXX6VTk2vANB95F/view?usp=sharing)
 
 
 **Cookies usage (Documentation)**
