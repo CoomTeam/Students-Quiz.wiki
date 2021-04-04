@@ -16,3 +16,4 @@ This quiz will help **HZ Marketing team** to collect Emails of the prospective s
 * [Roles of the team in Agile](https://github.com/CoomTeam/Students-Quiz/wiki/Team-structure)
 * [Project requirements as User Stories](https://github.com/CoomTeam/Students-Quiz/wiki/Requirements-User-stories--Validation)
 * [Communication and Daily meeting plan](https://github.com/CoomTeam/Students-Quiz/wiki/Communication-and-meeting-plan)
+* [Documentation and Diagramms](https://github.com/CoomTeam/Students-Quiz/wiki/Documentation-and-Diagramms)
