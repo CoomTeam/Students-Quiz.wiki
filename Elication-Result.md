@@ -1,8 +1,7 @@
 Here you can find our elicitation results.
 The results are stored in files for better organisation.
-
-
-
+-
+-
 **HZ Marketing team – Hugo Massar (stakeholders, client)**
 
 > Interview (Daniil, Kirill)
