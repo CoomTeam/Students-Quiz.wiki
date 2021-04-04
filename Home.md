@@ -20,4 +20,4 @@ This quiz will help **HZ Marketing team** to collect Emails of the prospective s
 * [Current elicitation plan]()
 * [The elicitation results of the team]()
 * [Projects risks](https://github.com/CoomTeam/Students-Quiz/wiki/Risks-of-the-current-project)
-* [Business process of the client]()
+* [Business process of the client](https://github.com/CoomTeam/Students-Quiz/wiki/Business-process)
