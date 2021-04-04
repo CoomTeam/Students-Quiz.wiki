@@ -19,3 +19,4 @@ This quiz will help **HZ Marketing team** to collect Emails of the prospective s
 * [Documentation and Diagramms](https://github.com/CoomTeam/Students-Quiz/wiki/Documentation-and-Diagramms)
 * [Current elicitation plan]()
 * [The elicitation results of the team]()
+* [Projects risks](https://github.com/CoomTeam/Students-Quiz/wiki/Risks-of-the-current-project)
