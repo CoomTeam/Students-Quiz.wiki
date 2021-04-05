@@ -7,3 +7,12 @@ Requierments from the interview on paper:
 
 KANO model:
 > ![Kano](https://i.postimg.cc/5t6kxKB6/Screenshot-2021-03-30-at-20-11-50.png)
+
+Easy quiz system:
+> ![Quiz](https://i.postimg.cc/7Y5zYLwV/Screenshot-2021-04-04-at-14-43-03.png)
+
+Logic set-up:
+> ![](https://i.postimg.cc/LX0srzYM/Screenshot-2021-04-04-at-14-42-53.png)
+
+Mid map: 
+> ![](https://i.postimg.cc/dtRh0ZgG/Untitled-Diagram.png)
