@@ -11,7 +11,7 @@ This quiz will help **HZ Marketing team** to collect emails of the prospective s
 
 The quiz user stories can be found in the issues page.
 
-### Links and Documentation
+## Links and Documentation
 
 **Links below will take you to different pages/documentations of our project:**
 * [Setting up development environment](https://github.com/CoomTeam/Students-Quiz/wiki/How-to-setup-project)
