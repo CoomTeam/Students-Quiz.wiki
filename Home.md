@@ -7,11 +7,11 @@ We are creating a **Student Type Quiz** for the **HZ Marketing team**.
 
 The Idea is to recreate the **16 Personality quiz** and create **HZ Student type quiz.** In which students find out, what kind of student type they might be.
 
-This quiz will help **HZ Marketing team** to collect Emails of the prospective students into the CRM system, which will be later used by **HZ Marketing team** in their marketing purposes and to later **recruit** prospective student in to the **HZ University of Applied Sciences**.
+This quiz will help **HZ Marketing team** to collect emails of the prospective students into their CRM system, which will be later used by **HZ Marketing team** in their marketing purposes to eventually **recruit** prospective student to the **HZ University of Applied Sciences**.
 
-The quiz user stories are found in the issues page, you are welcome to view them.
+The quiz user stories can be found in the issues page.
 
-## Link and Documentation
+### Links and Documentation
 
 **Links below will take you to different pages/documentations of our project:**
 * [Setting up development environment](https://github.com/CoomTeam/Students-Quiz/wiki/How-to-setup-project)
