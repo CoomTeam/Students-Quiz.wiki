@@ -10,5 +10,5 @@ out the whole project to mitigate them as much as possible.
 
 ### Risks:
 
-![](https://i.postimg.cc/KcskTkbC/Screenshot-2021-04-04-at-13-20-01.png)
-![](https://i.postimg.cc/Tw31LG4R/Screenshot-2021-04-04-at-13-21-16.png)
+![Risks page 1](https://i.postimg.cc/KcskTkbC/Screenshot-2021-04-04-at-13-20-01.png)
+![Risks page 1](https://i.postimg.cc/Tw31LG4R/Screenshot-2021-04-04-at-13-21-16.png)
