@@ -12,7 +12,7 @@ Easy quiz system:
 > ![Quiz](https://i.postimg.cc/7Y5zYLwV/Screenshot-2021-04-04-at-14-43-03.png)
 
 Logic set-up:
-> ![](https://i.postimg.cc/LX0srzYM/Screenshot-2021-04-04-at-14-42-53.png)
+> ![Logic mind map on how it works](https://i.postimg.cc/LX0srzYM/Screenshot-2021-04-04-at-14-42-53.png)
 
 Mid map: 
-> ![](https://i.postimg.cc/dtRh0ZgG/Untitled-Diagram.png)
+> ![Mind map for requierments](https://i.postimg.cc/dtRh0ZgG/Untitled-Diagram.png)
