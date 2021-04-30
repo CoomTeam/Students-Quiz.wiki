@@ -1,7 +1,7 @@
 1. Workload distribution throughout the sprint has been balanced, but also according to skill, other school work
    and life events of each team member.
 
-2. Team members who have swapped roles, have gotten to know eachother's new roles by discussing them with their previous
+2. Team members who have swapped roles, have gotten to know each other's new roles by discussing them with their previous
    owner.
 
 3. Each team member has gotten to know, and executed the extra work he should put in for his side-role, 
