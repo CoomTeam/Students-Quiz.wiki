@@ -4,9 +4,9 @@ Current roles of our team members
 
 | Member  | Main role | Second Role |
 | ------------- | ------------- |  ------------- |
-| Daniils  | Team Coach | Developer |
-| Kirills  | Developer  | - |
+| Daniils  | Tracker | Developer |
+| Kirills  | OSC  | - |
 | Iosif  | Developer  | - |
-| Helvis  | Tracker  | Developer |
+| Helvis  | Developer | - |
 | Boris  | OSC  | Developer |
-| Deyan  | OSC  | Developer |
+| Deyan  | Team Coach  | Developer |
