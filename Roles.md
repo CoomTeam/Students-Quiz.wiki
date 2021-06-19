@@ -18,9 +18,9 @@ Sprint 5
 | ------------- | ------------- |  ------------- |
 | Daniils  | Team Coach | Developer |
 | Kirills  | Developer  | - |
-| Iosif  | Developer  | - |
+| Iosif  | OSC | Developer  |
 | Helvis  | Tracker | Developer |
-| Boris  | OSC  | Developer |
+| Boris  | Developer | - |
 | Deyan  | Team Coach  | Developer |
 
 Sprint 6
