@@ -7,10 +7,11 @@
 
 # Sprint 5
 ***
-* Placeholder
-* Placeholder
-* Placeholder
-* Placeholder
+* Polish presentability of the project
+* Implement the client's suggested CRM system into the project
+* Make a coherent planning for the final demo. Every member should be informed with their role in it
+* Update the project's wiki with relevant information such as project installation guide etc
+* Optimize project's code to be more sustainable
 
 # Sprint 6
 ***
