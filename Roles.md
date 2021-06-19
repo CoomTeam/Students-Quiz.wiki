@@ -1,5 +1,7 @@
 ## Roles
 
+Here on the page, we have done the sprint planning part in which we decide the
+team members' roles in the current sprints.
 
 Sprint 4
 
