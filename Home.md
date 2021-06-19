@@ -14,12 +14,13 @@ The quiz user stories can be found in the issues page.
 ## Links and Documentation
 
 **Links below will take you to different pages/documentations of our project:**
-* [Setting up development environment](https://github.com/CoomTeam/Students-Quiz/wiki/How-to-setup-project)
-* [Roles of the team in Agile](https://github.com/CoomTeam/Students-Quiz/wiki/Roles)
-* [Current project status](https://github.com/CoomTeam/Students-Quiz/wiki/Current-project-status)
-* [Communication and Daily meeting plan](https://github.com/CoomTeam/Students-Quiz/wiki/Team-Communication)
+* [Setup tutorial](https://github.com/CoomTeam/Students-Quiz/wiki/How-to-setup-project)
+* [Early prototypes](https://github.com/CoomTeam/Students-Quiz/wiki/Project-prototypes)
+* [Roles](https://github.com/CoomTeam/Students-Quiz/wiki/Roles)
+* [Project status](https://github.com/CoomTeam/Students-Quiz/wiki/Project-status)
+* [Team Communication](https://github.com/CoomTeam/Students-Quiz/wiki/Team-Communication)
 * [Documentation and Diagramms](https://github.com/CoomTeam/Students-Quiz/wiki/Docs-&-Diagrams)
-* [Current elicitation plan](https://github.com/CoomTeam/Students-Quiz/wiki/Elicitation-Plan)
-* [The elicitation results](https://github.com/CoomTeam/Students-Quiz/wiki/Elicitation-Results)
-* [Projects risks](https://github.com/CoomTeam/Students-Quiz/wiki/Risks)
+* [Elicitation plan](https://github.com/CoomTeam/Students-Quiz/wiki/Elicitation-Plan)
+* [Elicitation results](https://github.com/CoomTeam/Students-Quiz/wiki/Elicitation-Results)
+* [Risks](https://github.com/CoomTeam/Students-Quiz/wiki/Risks)
 * [Business processes](https://github.com/CoomTeam/Students-Quiz/wiki/Business-process)
