@@ -1,5 +1,4 @@
 # Sprint 4
-***
 * Add admin panel to the project
 * Start conceptualizing quiz content
 * Contact client in regards to their CRM system and Google Analytics requirements
