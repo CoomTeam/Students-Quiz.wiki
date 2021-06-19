@@ -1,9 +1,11 @@
 # Sprint 4
 ***
-* Placeholder
-* Placeholder
-* Placeholder
-* Placeholder
+* Add admin panel to the project
+* Start conceptualizing quiz content
+* Contact client in regards to their CRM system and Google Analytics requirements
+* Create initial backbone for the quiz's CRUD elements
+* Add dark mode
+* Study Voyager and Voyager tracking documentation
 
 # Sprint 5
 ***
