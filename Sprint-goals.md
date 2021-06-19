@@ -20,7 +20,7 @@
 * Have a mid-sprint client meeting, accompanying the one at the end.
 * Start creating results art
 
-# Sprint 7
+# Sprint 7 
 * Optimize quiz content
 * Optimize code completely
 * Finish content art
