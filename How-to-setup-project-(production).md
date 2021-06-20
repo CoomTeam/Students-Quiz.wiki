@@ -67,15 +67,14 @@ Once your credentials are in the `.env` file, now you can migrate your database.
 $ php artisan migrate
 ```
 
-### 8. Seed the database
-The repository has a seeding file setup, then now is the time to run the seed, which fills your database with starter 
-or dummy data.
-
-After the migrations are complete and you have the database structure required, then you can seed the database (which 
-means add dummy data to it).
-
+### 8. Install Voyager
+To install Voyager you can follow their [official documentation](https://voyager-docs.devdojo.com/getting-started/installation). In short. run these commands:
 ```shell script
-$ php artisan db:seed
+$ php artisan voyager:install
+```
+Create a new user by running this command:
+```shell script
+$ php artisan voyager:admin your@email.com --create
 ```
 
 ### 9. Install NPM dependencies
@@ -93,3 +92,15 @@ note: SCSS and CSS is like JavaScript and TypeScript.
 $ npm run prod
 ```
 
+### 11. Menu Builder
+
+For adding out custom menus to Voyagers left side bar, we need to go to the **Menu Builder** tab inside **Tools** tab. From here, you should go to builder for admin role, and create new menu items for this links:
+
+* /quiz-panel/admin/quiz-editor
+* /quiz-panel/admin/results-editor
+* /quiz-panel/admin/quiz-editor/import
+* /quiz-panel/admin/quiz-editor/export
+
+### 12. Importing Quiz
+
+Now, when Voyager setted up properly, you should go to the importing page _(/quiz-panel/admin/quiz-editor/import)_, to import all quiz data. You can find latest quiz content in [this file](https://github.com/CoomTeam/Students-Quiz/blob/main/other/import.txt).
