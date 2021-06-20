@@ -78,10 +78,18 @@ DB_PASSWORD=
 // ...
 ```
 
-### 7. Import the database
-
-///////////////////////////////////////////////////////////////////
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+### 7. Install Voyager
+To install Voyager you can follow their [official documentation](https://voyager-docs.devdojo.com/getting-started/installation). In short. run these commands:
+```shell script
+$ composer require tcg/voyager
+```
+```shell script
+$ php artisan voyager:install
+```
+Create a new user by running this command:
+```shell script
+$ php artisan voyager:admin your@email.com --create
+```
 
 ### 8. Install NPM dependencies
 After setting up working Laravel project you should install NPM dependencies. They are used to run Laravel Mix, which compiles SCSS and JS from `resources/` directory to the `public/mix/` directory.
