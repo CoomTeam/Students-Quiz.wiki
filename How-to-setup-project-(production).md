@@ -90,6 +90,6 @@ The HTML in the project loads CSS and JS assets from `public/mix/` directory. Wh
 note: SCSS and CSS is like JavaScript and TypeScript.
 
 ```shell script
-$ npm run dev
+$ npm run prod
 ```
 
