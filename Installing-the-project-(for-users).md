@@ -78,34 +78,24 @@ DB_PASSWORD=
 // ...
 ```
 
-### 7. Migrate the database
-Once your credentials are in the `.env` file, now you can migrate your database.
+### 7. Import the database
 
-```shell script
-$ php artisan migrate
-```
+///////////////////////////////////////////////////////////////////
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-### 8. Seed the database
-The repository has a seeding file setup, then now is the time to run the seed, which fills your database with starter 
-or dummy data.
-
-After the migrations are complete and you have the database structure required, then you can seed the database (which 
-means add dummy data to it).
-
-```shell script
-$ php artisan db:seed
-```
-
-### 9. Install NPM dependencies
+### 8. Install NPM dependencies
 After setting up working Laravel project you should install NPM dependencies. They are used to run Laravel Mix, which compiles SCSS and JS from `resources/` directory to the `public/mix/` directory.
 
 ```shell script
 $ npm install
 ```
-### 10. Compiling TS and SCSS to JS and CSS.
+### 9. Compiling TS and SCSS to JS and CSS.
 
-We develop some parts of the app using typescript and SCSS, those are languages which are very confortable to work with, but they are not recognized by web browsers. For your version of the app to work in the browser you need to "translate" those languages to ones that browser understands.
+We develop some parts of the app using typescript and SCSS, those are languages which are very comfortable to work with, but they are not recognized by web browsers. For your version of the app to work in the browser you need to "translate" those languages to ones that browser understands.
 
+This command will do the trick.
+Btw, comfortable code is stored in resources/js and resources/css directories.
+And translated code is located in public/mix directory.
 
 ```shell script
 $ npm run dev
