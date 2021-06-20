@@ -20,4 +20,4 @@ The point system:
 4 and up - has 2 fiting answers (2+2) (2+3)
 <br>
 
-All questions we're specificaly made to achive this goal.
+All questions we're specifically made to achive this goal.
